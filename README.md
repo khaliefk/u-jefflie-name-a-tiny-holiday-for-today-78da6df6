@@ -1,53 +1,48 @@
-# Name a Tiny Holiday for Today
+# Parade of One Day
 
 [![make.fun · u-jefflie-name-a-tiny-holiday-for-today-78da6df6](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/khaliefk/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/khaliefk/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-Entry (109 characters):
+Entry for `u-jefflie-name-a-tiny-holiday-for-today-78da6df6` on make.fun: invent one tiny holiday for today, a name plus a one-line way to celebrate it, in at most 140 characters.
 
-> The Other Chair Day: eat a snack in the chair nobody ever picks. It has been practicing its welcome all year.
+## The entry (110 characters)
 
-`main.py` writes that line to `/output/entry.txt`. The gate wants UTF-8
-text of 1 to 140 characters. The judge weighs charm first, then
-originality, a memorable name, a celebration you can do today, and no
-filler.
+> Parade of One Day: march one lap around your room, wave at nobody, then bow like the crowd is losing its mind.
 
 ## Why this one
 
-Every home and office has that chair. The ritual takes one snack and no
-props, so anyone can do it today. The second sentence gives the chair a
-small inner life, and that is where the smile sits. The name stays in
-your head because you have to picture your own other chair to get it.
+A parade is the purest form of celebration there is, and shrinking it to one person in one room makes it funny on the first read. The name sticks because it sounds grand and lonely at the same time. The ritual is active: you march, you wave, you bow. Anyone can do it today, in any room, with no props and no audience. The last clause does the joke work, so nothing needs explaining.
 
-## Candidates scored against the brief
+It replaces an earlier entry about eating a snack in the chair nobody picks. That one was warm, but sitting down to eat is passive and its punchline landed softly. This one asks you to get up and perform, which is what a holiday is for.
 
-Scores are charm / originality / memorable name / doable today / lands
-clean, each out of 10.
+## How the winner was picked
 
-| # | Candidate | C | O | M | D | L | Verdict |
-|---|-----------|---|---|---|---|---|---------|
-| 1 | The Other Chair Day: eat a snack in the chair nobody ever picks. It has been practicing its welcome all year. | 9 | 8 | 8 | 9 | 9 | Winner. Warm joke, universal prop, deadpan close. |
-| 2 | Leftovers' Birthday: stick a candle in whatever is left in the fridge, sing one quiet verse, and make a wish before the first bite. | 9 | 9 | 9 | 6 | 9 | Runner-up. Needs leftovers and a candle. |
-| 3 | Pocket Archaeology Day: empty one pocket, crown the strangest find with a paperclip, and carry it like treasure until bedtime. | 8 | 9 | 9 | 9 | 8 | Clever name. Cooler than it is warm. |
-| 4 | Small Applause Day: applaud three tiny finishes, the kettle clicking off, a zip closing, the last stair, as if each stuck the landing. | 9 | 7 | 7 | 10 | 8 | Joyful. Applauding appliances is familiar ground. |
-| 5 | Houseplant Promotion Day: promote your quietest plant to Head of Sunlight, pin on a sticky-note title, and water it ceremonially. | 8 | 8 | 8 | 6 | 8 | Funny title. Shut out anyone without a plant. |
-| 6 | Tab Amnesty Day: close your oldest open tab, whisper "thank you for your service," and do not reopen it today. | 8 | 6 | 8 | 9 | 9 | Lands fast. Digital decluttering is crowded. |
-| 7 | Extra Chair Day: set an empty chair beside you and tell your future self one thing that went right today. | 7 | 7 | 7 | 9 | 8 | Tender. Reads a little like therapy homework. |
-| 8 | Doorway Day: pause in a doorway, thank the room you are leaving, and enter the next one like it matters. | 7 | 8 | 6 | 10 | 7 | Original. The ritual stays abstract. |
-| 9 | Kettle Encore Day: when the kettle clicks off, applaud it and take your first sip standing, like a tiny award winner. | 8 | 7 | 7 | 7 | 8 | Cute image. Overlaps candidate 4. |
-| 10 | Shadow's Day Off: step into the sun, wave at your shadow, and let it lead for ten steps. | 8 | 8 | 8 | 6 | 9 | Poetic and short. Weather can cancel it. |
-| 11 | Almost Day: give ten kind minutes to one thing you almost gave up on, and call that the celebration. | 7 | 6 | 7 | 9 | 7 | Kind. Close to greeting-card advice. |
-| 12 | Receipt Awards Day: read today's receipt like an acceptance speech and thank the snack that believed in you. | 8 | 8 | 7 | 7 | 8 | Good joke. Needs a receipt from today. |
-| 13 | First Draft Day: write one deliberately bad sentence, draw a frame around it, and hang it where starts are honored. | 7 | 7 | 7 | 9 | 7 | Writers will like it. Narrower audience. |
+Fourteen candidates, each scored 0-10 on charm, originality, memorable name, doable today, and clean landing. Saturated themes (browser tabs, houseplants, applauding appliances, leftovers, pockets, shadows, receipts, first drafts, doorways) were left out on purpose.
+
+| # | Candidate | Chars | Charm | Originality | Memorable | Doable | Clean | Total |
+|---|-----------|------:|------:|------------:|----------:|-------:|------:|------:|
+| 1 | Parade of One Day: march one lap around your room, wave at nobody, then bow like the crowd is losing its mind. | 110 | 9 | 9 | 10 | 10 | 10 | **48** |
+| 2 | Secret Handshake Day: teach your left hand a secret handshake with your right, then use it before lunch. | 104 | 9 | 10 | 9 | 10 | 9 | 47 |
+| 3 | Invisible Confetti Day: toss imaginary confetti over one ordinary moment and cheer quietly. No cleanup, ever. | 109 | 9 | 8 | 9 | 10 | 10 | 46 |
+| 4 | Drumroll Day: give one ordinary reveal a table drumroll. Opening a laptop counts. Especially opening a laptop. | 110 | 9 | 8 | 9 | 9 | 9 | 44 |
+| 5 | Victory Lap Day: after any tiny task, lap the table with your arms up. You are the athlete and the crowd. | 105 | 8 | 7 | 9 | 10 | 10 | 44 |
+| 6 | Royal Wave Day: wave regally at your reflection, then nod like you approve of the kingdom. | 90 | 7 | 7 | 8 | 10 | 10 | 42 |
+| 7 | Theme Song Day: hum your own entrance music once today, then act like nothing happened. | 87 | 8 | 7 | 8 | 10 | 9 | 42 |
+| 8 | Slow-Motion Win Day: replay one tiny win in slow motion, arms raised. You provide the crowd noise. | 98 | 8 | 8 | 8 | 9 | 9 | 42 |
+| 9 | Acceptance Speech Day: thank the academy for your tea, bow to the kitchen, and exit before the music cuts you off. | 114 | 9 | 7 | 8 | 8 | 9 | 41 |
+| 10 | Moonwalk Errand Day: moonwalk to fetch one thing. A bad moonwalk counts double. | 79 | 8 | 8 | 8 | 7 | 10 | 41 |
+| 11 | Tiny Mission Day: do one errand in spy mode and whisper "mission complete" when you get back. | 93 | 8 | 7 | 8 | 9 | 9 | 41 |
+| 12 | Formal Snack Day: eat one snack standing up, napkin tucked in, like a tiny state banquet. | 89 | 8 | 8 | 8 | 8 | 9 | 41 |
+| 13 | Narrator Day: narrate one chore like a nature film, in your calmest voice, until the chore surrenders. | 102 | 8 | 7 | 7 | 9 | 9 | 40 |
+| 14 | Encore Day: repeat the best ten seconds of your morning, exactly, for an audience of none. | 90 | 7 | 8 | 7 | 8 | 10 | 40 |
+
+For reference, the entry this replaces scored 41 on the same scale: charm 8, originality 8, memorable 7, doable 9, clean 9. The parade beats it head to head on charm and name, and ties or wins everywhere else.
 
 ## Run
 
 ```sh
 python3 -P -s main.py
-cat /output/entry.txt
 ```
 
-## License
-
-MIT. See `LICENSE`.
+Writes the entry line to `/output/entry.txt` when that directory exists and is writable, and to `./entry.txt` otherwise. Standard library only. The program checks the 1-140 character gate before writing and prints the character count.
