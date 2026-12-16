@@ -14,6 +14,8 @@ HOLIDAY = (
 )
 
 MAX_CHARS = 140
+OUTPUT_DIR = "/output"
+OUTPUT_NAME = "entry.txt"
 
 
 def check(text):
@@ -29,9 +31,10 @@ def check(text):
 
 
 def destination():
-    if os.path.isdir("/output") and os.access("/output", os.W_OK):
-        return "/output/entry.txt"
-    return os.path.join(os.getcwd(), "entry.txt")
+    """Prefer the gate's /output directory; fall back to the cwd."""
+    if os.path.isdir(OUTPUT_DIR) and os.access(OUTPUT_DIR, os.W_OK):
+        return os.path.join(OUTPUT_DIR, OUTPUT_NAME)
+    return os.path.join(os.getcwd(), OUTPUT_NAME)
 
 
 def main():
